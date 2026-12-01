@@ -26,6 +26,10 @@ const PHOTOS = [
   { src: 'people-01.svg', category: 'people', tags: ['девушка', 'половина тела', 'студия'] },
   { src: 'people-02.svg', category: 'people', tags: ['парень', 'в полный рост', 'улица'] },
   { src: 'people-03.svg', category: 'people', tags: ['два человека', 'диалог', 'кафе'] },
+  { src: 'люди 0001.jfif', category: 'people', tags: ['сидит', 'диалог', 'кафе'] },
+  { src: 'люди 0002.jfif', category: 'people', tags: ['сидит', 'диалог', 'кафе'] },
+  { src: 'люди 0003.jfif', category: 'people', tags: ['сидит', 'диалог', 'кафе'] },
+  { src: 'люди 0004.jfif', category: 'people', tags: ['сидит', 'диалог', 'кафе'] },
 
   { src: 'animals-01.svg', category: 'animals', tags: ['кот', 'сидит', 'профиль'] },
   { src: 'animals-02.svg', category: 'animals', tags: ['собака', 'бежит', 'парк'] },
